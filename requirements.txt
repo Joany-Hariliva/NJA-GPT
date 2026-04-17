@@ -1,0 +1,5 @@
+ollama
+torch
+pandas
+scikit-learn
+matplotlib
